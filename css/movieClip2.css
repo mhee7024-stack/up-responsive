@@ -1,0 +1,81 @@
+.clip{overflow: hidden;background:#fff;padding: 70px 30px}
+.subTitle {
+    position: relative;
+    padding-top: 10px;
+    font-size: 2em;
+    font-family: 'Arial', sans-serif;
+    text-align: center;
+    color: #666
+}
+
+.clip_part:hover .subTitle span{color: #2ea2f4}
+
+.clip_part:first-child{width:100%;}
+.clip_part {
+    width:50%; float: left;
+    margin-bottom: 20px;
+}
+
+.clip_part .contentArea {
+    position: relative;
+    width: 92%;
+    margin: 20px auto
+}
+.clip_part .con1{width: 96%;}
+
+.imgPart {
+    position: relative;
+    cursor: pointer;
+    margin-bottom: 30px
+}
+
+.clip_part .contentArea .imgPart .popup-youtube>img {
+    width: 100%;
+    box-shadow: 3px 3px 3px rgba(0, 0, 0, .3)
+}
+
+.clip_part .playBnt {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 80px;
+    height: 80px;
+    margin: -40px 0 0 -40px;
+    border-radius: 94px;
+    background: rgba(0,0,0,.4)
+}
+
+.clip_part .imgPart:hover .playBnt {
+    background: rgba(46,162,244,.9)
+}
+
+.clip_part .playBnt img {
+    position: relative;
+    width: 40px;
+    top: 50%;
+    left: 50%;
+    margin: -22px 0 0 -18px    
+}
+
+@media screen and (max-width:640px) {
+    .clip{padding: 50px 30px}
+    .subTitle {font-size: 1.5em}
+    .subTitle span{color: #2ea2f4}
+    
+    .clip_part:first-child{width:96%;margin: 0 auto}
+    .clip_part {
+    width:auto; float:none;}
+    .clip_part .playBnt {background: rgba(46,162,244,.9)}
+    
+}
+
+@media screen and (max-width:480px) {
+    .clip_part .playBnt {
+        width: 95px;
+        height: 95px;
+        margin: -48px 0 0 -48px
+    }
+    .clip_part .contentArea {
+        width: auto
+    }
+}

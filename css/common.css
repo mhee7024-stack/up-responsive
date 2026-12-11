@@ -1,0 +1,76 @@
+/* Reset CSS  */
+
+@import url('https://fonts.googleapis.com/css?family=Amatic+SC:700|Literata&display=swap');
+@import url('https://fonts.googleapis.com/css?family=Passion+One&display=swap');
+@import url('https://fonts.googleapis.com/css?family=Julius+Sans+One&display=swap');
+
+* { margin:0; padding:0; border:0; outline:0; vertical-align:top;
+-webkit-text-size-adjust:none;  }
+html,body {font-family:'돋움', Dotum; font-size:16px; color:#333;}
+article, aside, details, figcaption, figure, footer, header, hgroup, menu, nav, section { display:block; }
+ul, ol, dl { list-style:none; }
+img, video {border:0; vertical-align:top; }
+a, a:link {color:#333;text-decoration:none; }
+a:visited { color:#333; }
+a:hover, a:active {color:#333;text-decoration:none; }
+table { border-collapse:collapse; border-spacing:0; }
+input, select { vertical-align:middle; }
+label { cursor:pointer; }
+.blind,legend,hr,caption { display:block; overflow:hidden; position:absolute; top:0; left:-1000em; }
+i,em,address { font-style:normal; font-weight:normal; }
+.hidden{display: block;position: absolute;top:0;left: -1000%; width: 1px;height: 1px;overflow: hidden;color: #fff;}
+
+
+/*skip nav영역*/
+#skipNav{position:relative;width:100%;overflow:hidden;z-index: 110}
+#skipNav a{display:block; height:1px; margin-bottom:-1px;overflow:hidden;
+            text-align:center; text-decoration:none; color:#333; font-size:16px;}
+#skipNav a:hover,#skipNav a:focus,#skipNav a:active
+{display:block;height:auto;padding:10px 0;background:#f2f2f2;}
+
+/*헤더영역*/
+#headerArea{position:fixed; z-index: 30; left:0; top: 0; width: 100%}	
+.headerInner{ margin: 0 2%;overflow: hidden}
+h1{float: left}
+.logo {padding-top: 25px;}
+.logo a{display: block;width: 154px;height:62px;background:url(../images/logo.png);text-indent: -999px;overflow: hidden;}
+
+.mainMenu{float: right;margin-top: 35px}
+.mainMenu ul{overflow: hidden}
+.mainMenu ul li{float: left;color: #fff;margin-right:30px;}
+.mainMenu ul li:last-child{margin-right:0}
+.mainMenu ul li a{color: #fff;font-family: 'Passion One', cursive;font-size: 35px}
+
+.menuOpen{color: #2ea2f4;display:none}
+
+.mainMenu ul li:hover{border-bottom: 2px solid #fff}
+
+
+/*푸터영역*/
+#footerArea{background:url(../images/footer_logo1.png) center 30px no-repeat,url(../images/footer_logo2.png) no-repeat center bottom 40px #666;padding: 110px 0;}
+#footerArea p{color: #fff;text-align: center;line-height: 1.5em}
+
+
+/* 태블릿 */
+@media screen and (max-width:1024px) {
+.logo{padding-bottom: 20px}
+.logo a {width: 111px;height: 42px;background-size: 111px 42px}
+.mainMenu ul li a{font-size: 25px}
+}
+
+/* 모바일 */
+@media screen and (max-width:640px) {
+#headerArea{background:#fff;height: 70px;;position:fixed;z-index: 11;box-shadow:0 1px 5px 1px rgba(0,0,0,.1)}
+.logo{position: absolute;position: absolute;top:12px;left: 50%;padding-top:0;margin-left: -55px}
+.logo a{background:url(../images/mobile_logo.png) no-repeat;}
+
+.mainMenu{float:none;margin-top:0;width:100%; background:rgba(255,255,255,.9); display:none;position:absolute; top:70px; left:0}
+.headerInner .menuOpen{color:#2ea2f4;font-size: 2em;display:block;position: absolute;top: 18px;right: 18px}
+.headerInner .mainMenu li{float:none; margin:30px; text-align:center;margin-right:0;}
+.headerInner .mainMenu li a{color: #666;font-family:'arial';font-size: 20px}
+    
+.mainMenu ul li:hover{border-bottom: 0}
+}
+
+
+
